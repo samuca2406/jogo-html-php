@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+
+    <style>
+       
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: "Poppins", Arial, sans-serif;
+            background: linear-gradient(135deg, #3a4db7, #6b89ff);
+        }
+
+        form {
+            background: #ffffff;
+            padding: 40px 50px;
+            width: 350px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            animation: fadeIn 0.6s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+       
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #3a4db7;
+            font-size: 24px;
+        }
+
+       
+        label {
+            font-weight: 600;
+            font-size: 14px;
+            color: #333;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: all 0.3s ease;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #3a4db7;
+            box-shadow: 0 0 5px rgba(58, 77, 183, 0.4);
+        }
+
+       
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #3a4db7;
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #2a3a8f;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <form action="cadastro.php" method="POST">
+        <h2>Cadastro</h2>
+
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required>
+
+        <label for="senha">Senha:</label>
+        <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+        
+        <a href="loguin.html">Já tenho conta</a>
+
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+</body>
+</html>
